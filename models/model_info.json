@@ -1,0 +1,38 @@
+{
+  "model_name": "BatikLens MobileNetV2 v6",
+  "model_version": "v6-20261208-0134",
+  "winning_variant": "V6_print",
+  "labels": [
+    "kawung",
+    "truntum",
+    "megamendung",
+    "sidomukti",
+    "parang",
+    "dayak",
+    "maluku",
+    "lainnya"
+  ],
+  "input": "uint8 [1,224,224,3] 0..255",
+  "output": "calibrated softmax [1,8]",
+  "temperature": 0.7283864361737293,
+  "confidence_threshold": 0.73,
+  "cv_folds": 5,
+  "cv_summary": {
+    "variant": "V6_print",
+    "oof_accuracy": 0.827027027027027,
+    "oof_balanced_accuracy": 0.8361914294057096,
+    "oof_macro_f1": 0.8312416660747441,
+    "oof_motif_accuracy": 0.8570618264322178,
+    "oof_macro_f1_hp": 0.603961702742385,
+    "oof_accuracy_hp": 0.5891891891891892,
+    "n_hp": 555.0,
+    "oof_macro_f1_pub": 0.9103257275885789,
+    "oof_accuracy_pub": 0.9162162162162162,
+    "n_pub": 1480.0,
+    "fold_macro_f1_mean": 0.8353200117790985,
+    "fold_macro_f1_sd": 0.04489544140854707
+  },
+  "realtest_n": 285,
+  "realtest_accuracy": 0.775438596491228,
+  "final_include_realtest": false
+}
