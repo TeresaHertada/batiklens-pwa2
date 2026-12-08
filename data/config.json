@@ -1,0 +1,23 @@
+{
+  "modelPath": "./models/batiklens_web_uint8.tflite",
+  "modelVersion": "v6-20261208-0134",
+  "labels": [
+    "kawung",
+    "truntum",
+    "megamendung",
+    "sidomukti",
+    "parang",
+    "dayak",
+    "maluku",
+    "lainnya"
+  ],
+  "otherLabel": "lainnya",
+  "inputSize": 224,
+  "confidenceThreshold": 0.73,
+  "temperature": 0.7284,
+  "cropRatio": 0.7,
+  "sampleCropRatio": 1.0,
+  "sampleSize": 512,
+  "smoothingWindow": 5,
+  "scanIntervalMs": 900
+}
